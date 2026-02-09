@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>April Greiman | Home</title>
+    <style>
+        /* Reset */
+        * { margin:0; padding:0; box-sizing:border-box; }
+
+        body {
+            font-family: 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+
+        /* Header/Nav */
+        header { background: #000; color: #fff; padding: 1rem 2rem; }
+        nav ul { list-style: none; display: flex; gap: 2rem; justify-content: center; }
+        nav a { color: #fff; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #f04; }
+
+        /* Hero */
+        .hero { text-align: center; padding: 2rem; background: #e0e0e0; }
+        .hero img { width: 100%; max-width: 600px; height: auto; display: block; margin: 0 auto; }
+        .hero h1 { margin-top: 1rem; font-size: 2rem; }
+
+        /* Main Content */
+        main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+
+        /* Featured Works Grid */
+        .work-grid { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .work-grid figure { flex: 1 1 250px; text-align: center; }
+        .work-grid img { width: 100%; height: auto; }
+        figure figcaption { margin-top: 0.5rem; font-style: italic; }
+
+        /* Footer */
+        footer { text-align: center; padding: 1rem; background: #000; color: #fff; margin-top: 2rem; }
+
+        /* Media Query */
+        @media (max-width: 784px) {
+            nav ul { flex-direction: column; gap: 1rem; }
+            .work-grid { flex-direction: column; align-items: center; }
+            main { padding: 0 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href= "index.html">Home</a></li>
+                <li><a href= "about.html">About</a></li>
+                <li><a href= "works-6.html">Works</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src= "links/april_004.jpg">
+            <h1>April Greiman: Pioneer of Digital Graphic Design</h1>
+            <p>Bridging Swiss design principles with digital innovation.</p>
+        </section>
+
+        <section class="featured-works">
+            <h2>Featured Works</h2>
+            <div class="work-grid">
+                <figure>
+                    <img src= "links/Screen-Shot-2023-03-13-at-1.25.17-PM.png">
+                    <figcaption>Design Quarterly #133: “Does It Make Sense?”, 1998</figcaption>
+                </figure>
+                <figure>
+                    <img src= "links/1_wMyH9rSWaP7e74w-wx0sHg.webp">
+                    <figcaption>"Design Must Evoke An Emotional Response", 1986</figcaption>
+                </figure>
+                <figure>
+                    <img src= "links/upload-8cf27080-0735-11e8-8674-a709d30fc624.webp">
+                    <figcaption>"Wet Magazine, Vol 4 Issue 2", 1979</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Emily Stafford | April Greiman Tribute Site</p>
+    </footer>
+</body>
+</html>
